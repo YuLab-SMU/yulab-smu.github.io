@@ -8,6 +8,8 @@ title: News
 
 <strong><font color="green">Nov 2026</font></strong>: [SVP Maps Spatially Variable Functional Programs and Their Coupling in Spatial Transcriptomics](https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78741) 文章在 ***Advanced Science*** 期刊发表，恭喜徐双斌、王倩雯。
 
+- [Adv Sci前沿聚焦 | 南方医科大学余光创团队开发SVP解析空间转录组功能状态及其空间耦合](https://mp.weixin.qq.com/s/kCfZFpFJkLI16aLm8dK0PA)
+
 <strong><font color="green">Oct 2026</font></strong>: 谢国云以同等学力攻读硕士学位身份加入课题组。
 
 <strong><font color="green">Oct 2026</font></strong>: [Design foresight and model humility for omics inference ](https://authors.elsevier.com/a/1nxixcQbJIzZm)文章在 ***Trends in Genetics*** 期刊发表。
@@ -28,7 +30,7 @@ title: News
 
 <strong><font color="green">Aug 2026</font></strong>: 余光创、徐双斌获得国自然面上项目资助。
 
-<strong><font color="green">Aug 2026</font></strong>: R语言智能工作台 Rho 发布。
+<strong><font color="green">Aug 2026</font></strong>: R语言智能工作台 [Rho 发布](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzI5NjUyNzkxMg==&action=getalbum&album_id=4613058706887524353&subscene=126&scenenote=https%3A%2F%2Fmp.weixin.qq.com%2Fs%3F__biz%3DMzI5NjUyNzkxMg%3D%3D%26mid%3D2247501755%26idx%3D1%26sn%3D6e10c45dd8f42fb5d33ebd1151fe78b2%26chksm%3Dede2755753ae290171acbf3a7136d4c5ed670af9f0d6c85a2dc361b0742ead18f235366e5317%26scene%3D126%26sessionid%3D1797988709%26subscene%3D91%26clicktime%3D1797988716%26enterid%3D1797988716%26click_id%3D19%26key%3Ddaf9bdc5abc4e8d00ffbd406402545a4b643c2ddf34122f52b99974d495e8ca15a4c78388e0b9ac3df496cebb21b5df65d58f3719e7d5bbab33d7a40150cb75c534e7e378628071690da1dff8f6afc68709004fbcaf9a5363a62394b92bd99fd822a5cedaccf951fed2055540b0d7801b083d391c913e2908a5419bb38f1f8a8%26ascene%3D1%26uin%3DMTMxNjc4OTY2Mg%253D%253D%26devicetype%3DUnifiedPCLinux%26version%3Df2741108%26lang%3Den%26countrycode%3DCN%26exportkey%3Dn_ChQIAhIQDuI0Ca7MmOYYt1VkcpO3yxLPAQIE97dBBAEAAAAAAOriFR1tyxAAAAAOpnltbLcz9gKNyK89dVj0DXY4tvY4%252Fsb3uHhWEvms%252BqtgzO0c5uUA1l5l56Qfoudz9LXP2DDBiqpeZrqy7e9tv2oZjWpY86RYHFNJXSQi6udC4F2W69lTQKPW%252BkOVa8THxLZNy2%252F7za258tKAPxeItob73q9neyoS4NQhYbD9Q5rEAB6UllI4kAYbOWzYaC%252BIAb01C0hkAiIN4RUS2eENeKfSP3GKTl3IwLT9uPoP0tlTHc6tPndQbA%253D%253D%26acctmode%3D0%26pass_ticket%3DaDbZB1SVB4Xx469T26PbLgTNaG%252FefLyL3tvDlXI1I2KrsllQNYhLYQqDslJHj6Qxlj7xC9%252F8bLZRrujf3nQ%252BEQ%253D%253D%26wx_header%3D0%26fasttmpl_type%3D0%26fasttmpl_fullversion%3D8577245-en_US-html%26from_xworker%3D1&nolastread=1&sessionid=#wechat_redirect)。
 
 - [你的R语言智能伴侣：Rho](https://mp.weixin.qq.com/s/A8PVvNPbC_b89x_HR-99GA)
 - [从 RStudio 到 Rho，AI 替你跑代码，但控制权还是你的](https://mp.weixin.qq.com/s/X7tY3J9UPRPboGNbVDIWWQ)

@@ -4,3 +4,4 @@ Thumbs.db:encryptable
 .hugo_build.lock
 .vscode
 .workbuddy-ai/
+content/HKEY_CURRENT_USER*
