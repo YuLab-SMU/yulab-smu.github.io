@@ -1,4 +1,4 @@
-baseURL = "http://yulab-smu.top"
+baseURL = "https://yulab-smu.top"
 title = "YuLab@SMU"
 
 theme = "hugo-coder"
@@ -23,10 +23,10 @@ pygmentsCodeFencesGuessSyntax = true
     #gravatar = "john.doe@example.com"
     footerContent = "You are welcome to join us."
 
-    dateFormat = "September 1, 2018"
+    dateFormat = "January 2, 2006"
 
     hideFooter = false
-    hideCredits = false
+    hideCredits = true
     hideCopyright = false
     since = 2018
 
@@ -79,12 +79,12 @@ pygmentsCodeFencesGuessSyntax = true
 #    serverURL = "analytics.example.com"
 
 # If you want to use goatcounter(https://goatcounter.com) for analytics, add this section
-[params.goatCounter]
-    code = "code"
+#[params.goatCounter]
+#    code = "code"
 
 # If you want to use Cloudflare Web Analytics(https://cloudflare.com) for analytics, add this section
-[params.cloudflare]
-    token = "token"
+#[params.cloudflare]
+#    token = "token"
 
 [taxonomies]
   category = "categories"
@@ -112,13 +112,13 @@ pygmentsCodeFencesGuessSyntax = true
 #    icon = "fa fa-medium"
 #    weight = 5
 #    url = "https://medium.com/@johndoe"
-#[[params.social]]
-#    name = "RSS"
-#    icon = "fa fa-rss"
-#    weight = 6
-#    url = "https://yulab-smu.top/index.xml"
-#    rel = "alternate"
-#    type = "application/rss+xml"
+[[params.social]]
+    name = "RSS"
+    icon = "fa fa-rss"
+    weight = 4
+    url = "/index.xml"
+    rel = "alternate"
+    type = "application/rss+xml"
 
 
 [languages]

@@ -4,7 +4,7 @@ title: YuLab@SMU
 ---
 
 
-<center><img src="/images/members/2026-09-10.png" width='1000px'></center>
+<center><img src="/images/members/2026-09-10.jpg" width='1000px' alt=""></center>
 
 
 
