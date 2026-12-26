@@ -27,7 +27,7 @@ title: Contributions
 
 <a href="/contribution-tree-data/" style="color:black;font-weight:normal">
 
-We have developed a suite of software tools to handle tree-structured biological data. These tools (e.g., **treeio**, **ggtree**) address challenges in data parsing, integration and visualization, providing a programmable environment for evolutionary data analysis. These methods facilitate the processing of phylogenetic trees and associated data across various species.
+ Phylogenetic software writes trees in its own format, and the annotations that matter — divergence times, traits, omics measurements — live in separate files. **treeio** parses nearly any tree file into one object, **ggtree** draws it with ggplot2, and the annotations stay attached to the nodes they belong to.
 
 </a>
 
@@ -50,7 +50,7 @@ We have developed a suite of software tools to handle tree-structured biological
 
 <a href="/contribution-ai-scientific-computing/" style="color:black;font-weight:normal">
 
-We are developing AI-native infrastructure for scientific computing in R. **aisdk** provides a unified runtime for model providers, tools, agents, skills, channels, and image generation, while **ggai** builds on this foundation to support grammar-guided AI visualization, editable **ggplot2** sessions, and data-grounded scientific figure polish.
+ We write AI infrastructure as ordinary R packages: **aisdk** is the runtime (model providers, agents, tools, skills), **ggai** turns language into editable **ggplot2** sessions, and **Rho** is the workspace where a person and an agent share the same files, runs and results.
 
 </a>
 
@@ -74,7 +74,7 @@ We are developing AI-native infrastructure for scientific computing in R. **aisd
 
 <a href="/contribution-knowledge-mining/" style="color:black;font-weight:normal">
 
-We have developed methods and tools for biological knowledge mining. Our work—led by **clusterProfiler**—supports functional analysis of multi-omics data through semantic similarity measurement, enrichment analysis, and comparative analysis, extending to single-cell and spatial omics data. These tools assist researchers in interpreting large-scale biological datasets.
+ A gene list is not a result. **clusterProfiler** and its siblings turn lists into tested functional themes — enrichment, semantic similarity, comparative analysis — across thousands of species, and the same logic extends to ChIP-seq peaks, single cells, and spatial data.
 
 </a>
 
@@ -97,7 +97,7 @@ We have developed methods and tools for biological knowledge mining. Our work—
 
 <a href="/contribution-data-visualization/" style="color:black;font-weight:normal">
 
-We have developed a set of visualization tools to support scientific discovery. These tools apply the grammar of graphics to various data types, enabling researchers to visualize relationships across genomic, molecular, and cellular scales. Our aim is to provide effective visualization solutions for biological data analysis.
+ Base R, lattice and ggplot2 do not mix well in one figure. Our packages bridge them (**plotbb**, **ggplotify**, **aplot**) and add dedicated grammars for the data types we analyze ourselves: trees, enrichment results, alignments, glycans.
 
 </a>
 
