@@ -21,7 +21,7 @@
             {{ else }}
             <li class="navigation-item">
             {{ end }}
-              <a class="navigation-link {{ .Params.class }}" href="{{ index (apply (slice .URL) (.Params.urlFunc | default "relLangURL") ".") 0 }}">
+              <a class="navigation-link {{ .Params.class }}" href="{{ index (apply (slice .URL) (.Params.urlFunc | default "relLangURL") ".") 0 }}"{{ with .Params.target }} target="{{ . }}" rel="noopener"{{ end }}>
                 {{ .Name }}
 	            </a>
             </li>

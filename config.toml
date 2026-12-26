@@ -168,6 +168,12 @@ pygmentsCodeFencesGuessSyntax = true
             url = "news/"
 
             [[languages.en.menu.main]]
+            name = "Blog"
+            weight = 7
+            url = "https://yulab-smu.top/yulab-blog/"
+            params = { class = "external", target = "_blank" }
+
+            [[languages.en.menu.main]]
             name = "Contact"
             weight = 8
             url = "contact/"
